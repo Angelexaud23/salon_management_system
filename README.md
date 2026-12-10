@@ -1,7 +1,7 @@
 # salon_management_system
 A saloon management system would connect everyone in the business, from the owner's decisions down to the customer's experience. Here is what it would do at each level.
 
-## For the owner
+## For the owners
 
 - **Business overview:** A dashboard showing daily, weekly, and monthly revenue, expenses, and profit, so the owner can see how the business is performing without doing manual calculations.
 - **Financial control:** Tracking of payments (cash, mobile money, card), outstanding balances, and expenses such as rent, electricity, and product purchases.
@@ -17,13 +17,13 @@ A saloon management system would connect everyone in the business, from the owne
 - **Billing:** Quick invoice generation, receipts, discounts, and package pricing.
 - **Customer records:** A searchable database of client details and visit history.
 
-## For stylists and staff
+## For stylists and staff members
 
 - **Personal schedule:** Each staff member sees their own appointments for the day.
 - **Client preferences:** Notes on a client's previous styles, hair type, allergies, and products used, so service is consistent and safe.
 - **Performance tracking:** A clear view of their completed services and earnings.
 
-## For the customer
+## For the customers
 
 - **Online or mobile booking:** Choosing a service, stylist, and time without calling or visiting.
 - **Reminders:** SMS or app notifications that reduce missed appointments.
