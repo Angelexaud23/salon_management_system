@@ -44,3 +44,4 @@ A saloon management system would connect everyone in the business, from the owne
 8. Reports and analytics module
 9. Notifications module (SMS/email)
 
+This is going to serve every individual in the saloon
